@@ -8,6 +8,7 @@ authors:
 repository-code: "https://github.com/sntntHb/hlth-20059-medical-physics-radiation-oncology-lean4"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25540506"
 date-released: "2026-12-23"
 keywords:
   - lean4
