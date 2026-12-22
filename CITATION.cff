@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20059: Grand Challenges for Medical Physics Quality Assurance in Radiation Oncology"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20059-medical-physics-radiation-oncology-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+keywords:
+  - lean4
+  - formal-verification
+  - medical-physics
+  - radiation-oncology
+  - quality-assurance
+  - hlth-20059

@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20059: Grand Challenges for Medical Physics Quality Assurance in Radiation Oncology",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20059: Medical Physics in Radiation Oncology (Fiorino et al., Radiother. Oncol. 2020)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "medical-physics",
+    "radiation-oncology",
+    "quality-assurance",
+    "hlth-20059"
+  ]
+}
