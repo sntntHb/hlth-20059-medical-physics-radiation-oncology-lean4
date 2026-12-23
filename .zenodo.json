@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20059: Grand Challenges for Medical Physics Quality Assurance in Radiation Oncology",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20059: Medical Physics in Radiation Oncology (Fiorino et al., Radiother. Oncol. 2020)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20059: Grand Challenges for Medical Physics Quality Assurance in Radiation Oncology",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20059</strong> (Claudio Fiorino, Robert Jeraj, Catharine H. Clark, Cinzia Garibaldi, Dietmar Georg, Lena Muren, Wouter van Elmpt, et al., <em>Grand challenges for medical physics in radiation oncology</em>, <em>Radiotherapy and Oncology</em>, 2020, 153:7–14, DOI: 10.1016/j.radonc.2020.10.001), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Grand Challenges for Medical Physics Quality Assurance in Radiation Oncology</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>multiparametric_target_contouring_error_reduction</code> shows that for scale <code>E &gt; 0</code>, increasing <code>c0</code> to <code>c1</code> (<code>c0 &lt; c1</code>) reduces residual burden <code>E(1 − c0)</code> by <code>E(c1 − c0) &gt; 0</code>; (2) <code>ai_automated_qa_radiotherapy_safety_reach</code> (AI automated qa radiotherapy safety reach) establishes <code>B / p1 − B / p0 = (B · (p0 − p1)) / (p0 · p1) ∧ B / p0 &lt; B / p1</code>; (3) <code>precision_radiotherapy_qa_investment_threshold</code> characterizes the net-benefit threshold <code>0 &lt; q·B − cQ ↔ cQ &lt; q·B</code>; (4) <code>multicenter_radiation_oncology_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · g0 i) &lt; finSum (fun i =&gt; N i · g1 i)</code>). A concrete exact-rational witness <code>medical_physics_radiation_oncology_witness</code> over <code>RatQ</code> verifies <code>B = 12000, p0 = 200, p1 = 60</code> satisfying <code>B / p1 − B / p0 = 140 ∧ B / p0 &lt; B / p1</code>.</p><p>All proofs are machine-checked in <code>MedicalPhysicsRadiationOncologyResolution.lean</code> (1,167 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20059-medical-physics-radiation-oncology-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "radiation-oncology",
     "quality-assurance",
     "hlth-20059"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.radonc.2020.10.001",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
